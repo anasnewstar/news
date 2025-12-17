@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>খবর আজ | Khobor Aj</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="বাংলাদেশের সর্বশেষ এবং গুরুত্বপূর্ণ খবর পড়ুন। Daily important news from Bangladesh.">
+
+    <!-- Google Fonts: Hind Siliguri for Bangla -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>খবর আজ</h1>
+                <span class="date" id="currentDate"></span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="nav-link active" data-category="all">হোম</a></li>
+                    <li><a href="#" class="nav-link" data-category="বাংলাদেশ">বাংলাদেশ</a></li>
+                    <li><a href="#" class="nav-link" data-category="আন্তর্জাতিক">আন্তর্জাতিক</a></li>
+                    <li><a href="#" class="nav-link" data-category="খেলা">খেলা</a></li>
+                    <li><a href="#" class="nav-link" data-category="বিনোদন">বিনোদন</a></li>
+                    <li><a href="#" class="nav-link" data-category="অর্থনীতি">অর্থনীতি</a></li>
+                </ul>
+            </nav>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="খবর খুঁজুন...">
+                <i data-feather="search"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Ad Banner (Top) -->
+        <div class="ad-banner">
+            <p>বিজ্ঞাপন (Ad Space)</p>
+        </div>
+
+        <section class="news-feed">
+            <div class="section-header">
+                <h2>আজকের গুরুত্বপূর্ণ খবর</h2>
+                <div class="loader" id="loader"></div>
+            </div>
+
+            <div id="news-container" class="news-grid">
+                <!-- News cards will be injected here by JS -->
+            </div>
+        </section>
+    </main>
+
+    <!-- News Detail Modal -->
+    <div id="newsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="" class="modal-image">
+                <div class="modal-text">
+                    <span id="modalCategory" class="card-tag"></span>
+                    <h2 id="modalTitle"></h2>
+                    <span id="modalDate" class="date"></span>
+                    <div id="modalDescription" class="modal-desc"></div>
+
+                    <!-- Ad Banner (Inside Content) -->
+                    <div class="ad-banner-small">
+                        <p>বিজ্ঞাপন</p>
+                    </div>
+
+                    <a id="modalLink" href="#" target="_blank" class="btn-primary">পুরো খবরটি সোর্সে দেখুন</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> খবর আজ. সকল অধিকার সংরক্ষিত.</p>
+            <p class="source-credit">সংবাদ উৎস: প্রথম আলো</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+
+</html>
